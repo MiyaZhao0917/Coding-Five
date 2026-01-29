@@ -1,0 +1,66 @@
+alias_raw,alias_normalised,canonical_raw,canonical_normalised,category
+egg,egg,egg,egg,"Dairy, Eggs & Chilled"
+brown eggs,brown egg,egg,egg,"Dairy, Eggs & Chilled"
+free range eggs,free range egg,egg,egg,"Dairy, Eggs & Chilled"
+milk,milk,milk,milk,"Dairy, Eggs & Chilled"
+low fat milk,low fat milk,milk,milk,"Dairy, Eggs & Chilled"
+2% milk,2 milk,milk,milk,"Dairy, Eggs & Chilled"
+whole milk,whole milk,milk,milk,"Dairy, Eggs & Chilled"
+oat milk,oat milk,milk,milk,"Dairy, Eggs & Chilled"
+almond milk,almond milk,milk,milk,"Dairy, Eggs & Chilled"
+yogurt,yogurt,yogurt,yogurt,"Dairy, Eggs & Chilled"
+yoghurt,yoghurt,yogurt,yogurt,"Dairy, Eggs & Chilled"
+greek yogurt,greek yogurt,yogurt,yogurt,"Dairy, Eggs & Chilled"
+greek yoghurt,greek yoghurt,yogurt,yogurt,"Dairy, Eggs & Chilled"
+plain yogurt,plain yogurt,yogurt,yogurt,"Dairy, Eggs & Chilled"
+cheese,cheese,cheese,cheese,"Dairy, Eggs & Chilled"
+cheddar,cheddar,cheese,cheese,"Dairy, Eggs & Chilled"
+mozzarella,mozzarella,cheese,cheese,"Dairy, Eggs & Chilled"
+parmesan,parmesan,cheese,cheese,"Dairy, Eggs & Chilled"
+cream cheese,cream cheese,cheese,cheese,"Dairy, Eggs & Chilled"
+apple,apple,apple,apple,Fruit & Vegetables
+green apple,green apple,apple,apple,Fruit & Vegetables
+red apple,red apple,apple,apple,Fruit & Vegetables
+granny smith,granny smith,apple,apple,Fruit & Vegetables
+orange,orange,orange,orange,Fruit & Vegetables
+tangerine,tangerine,orange,orange,Fruit & Vegetables
+mandarin,mandarin,orange,orange,Fruit & Vegetables
+banana,banana,banana,banana,Fruit & Vegetables
+tomato,tomato,tomato,tomato,Fruit & Vegetables
+tomatoes,tomatoe,tomato,tomato,Fruit & Vegetables
+cherry tomato,cherry tomato,tomato,tomato,Fruit & Vegetables
+bread,bread,bread,bread,Bakery
+white bread,white bread,bread,bread,Bakery
+whole wheat bread,whole wheat bread,bread,bread,Bakery
+sourdough,sourdough,bread,bread,Bakery
+frozen dumplings,frozen dumpling,frozen dumplings,frozen dumpling,Frozen
+dumplings (frozen),dumpling frozen,frozen dumplings,frozen dumpling,Frozen
+frozen gyoza,frozen gyoza,frozen dumplings,frozen dumpling,Frozen
+pasta,pasta,pasta,pasta,Food Cupboard / Pantry
+spaghetti,spaghetti,pasta,pasta,Food Cupboard / Pantry
+penne,penne,pasta,pasta,Food Cupboard / Pantry
+macaroni,macaroni,pasta,pasta,Food Cupboard / Pantry
+olive oil,olive oil,olive oil,olive oil,Food Cupboard / Pantry
+extra virgin olive oil,extra virgin olive oil,olive oil,olive oil,Food Cupboard / Pantry
+oliveoil,oliveoil,olive oil,olive oil,Food Cupboard / Pantry
+rice,rice,rice,rice,Food Cupboard / Pantry
+jasmine rice,jasmine rice,rice,rice,Food Cupboard / Pantry
+basmati rice,basmati rice,rice,rice,Food Cupboard / Pantry
+chips,chip,chips,chip,Treats & Snacks
+potato chips,potato chip,chips,chip,Treats & Snacks
+crisps,crisp,chips,chip,Treats & Snacks
+bottled water,bottled water,bottled water,bottled water,Drinks
+water,water,bottled water,bottled water,Drinks
+mineral water,mineral water,bottled water,bottled water,Drinks
+sparkling water,sparkling water,bottled water,bottled water,Drinks
+still water,still water,bottled water,bottled water,Drinks
+juice,juice,juice,juice,Drinks
+orange juice,orange juice,juice,juice,Drinks
+apple juice,apple juice,juice,juice,Drinks
+fruit juice,fruit juice,juice,juice,Drinks
+dish soap,dish soap,dish soap,dish soap,Household
+washing up liquid,washing up liquid,dish soap,dish soap,Household
+dishwashing liquid,dishwashing liquid,dish soap,dish soap,Household
+cleaning spray,cleaning spray,cleaning spray,cleaning spray,Household
+surface cleaner,surface cleaner,cleaning spray,cleaning spray,Household
+all purpose cleaner,all purpose cleaner,cleaning spray,cleaning spray,Household

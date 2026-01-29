@@ -1,0 +1,105 @@
+alias_normalised,canonical_normalised,category,source
+volvic,bottled water,Drinks,brand
+volvic water,bottled water,Drinks,brand
+mr muscle,cleaning spray,Household,brand
+mr muscle cleaner,cleaning spray,Household,brand
+mrmuscle,cleaning spray,Household,brand
+walker,chip,Treats & Snacks,brand
+walker crisp,chip,Treats & Snacks,brand
+bread,bread,Bakery,item
+sourdough,bread,Bakery,item
+white bread,bread,Bakery,item
+whole wheat bread,bread,Bakery,item
+croissant,croissant,Bakery,item
+butter,butter,"Dairy, Eggs & Chilled",item
+salted butter,butter,"Dairy, Eggs & Chilled",item
+unsalted butter,butter,"Dairy, Eggs & Chilled",item
+cheddar,cheese,"Dairy, Eggs & Chilled",item
+cheese,cheese,"Dairy, Eggs & Chilled",item
+cream cheese,cheese,"Dairy, Eggs & Chilled",item
+mozzarella,cheese,"Dairy, Eggs & Chilled",item
+parmesan,cheese,"Dairy, Eggs & Chilled",item
+brown egg,egg,"Dairy, Eggs & Chilled",item
+egg,egg,"Dairy, Eggs & Chilled",item
+free range egg,egg,"Dairy, Eggs & Chilled",item
+2 milk,milk,"Dairy, Eggs & Chilled",item
+almond milk,milk,"Dairy, Eggs & Chilled",item
+low fat milk,milk,"Dairy, Eggs & Chilled",item
+milk,milk,"Dairy, Eggs & Chilled",item
+oat milk,milk,"Dairy, Eggs & Chilled",item
+whole milk,milk,"Dairy, Eggs & Chilled",item
+greek yoghurt,yogurt,"Dairy, Eggs & Chilled",item
+greek yogurt,yogurt,"Dairy, Eggs & Chilled",item
+plain yogurt,yogurt,"Dairy, Eggs & Chilled",item
+yoghurt,yogurt,"Dairy, Eggs & Chilled",item
+yogurt,yogurt,"Dairy, Eggs & Chilled",item
+bottled water,bottled water,Drinks,item
+mineral water,bottled water,Drinks,item
+sparkling water,bottled water,Drinks,item
+still water,bottled water,Drinks,item
+water,bottled water,Drinks,item
+coca cola,coke,Drinks,item
+coke,coke,Drinks,item
+coke zero,coke,Drinks,item
+apple juice,juice,Drinks,item
+fruit juice,juice,Drinks,item
+juice,juice,Drinks,item
+orange juice,juice,Drinks,item
+canned tomato,canned tomato,Food Cupboard / Pantry,item
+canned tomatoe,canned tomato,Food Cupboard / Pantry,item
+passata,canned tomato,Food Cupboard / Pantry,item
+tomato sauce,canned tomato,Food Cupboard / Pantry,item
+extra virgin olive oil,olive oil,Food Cupboard / Pantry,item
+olive oil,olive oil,Food Cupboard / Pantry,item
+oliveoil,olive oil,Food Cupboard / Pantry,item
+macaroni,pasta,Food Cupboard / Pantry,item
+pasta,pasta,Food Cupboard / Pantry,item
+penne,pasta,Food Cupboard / Pantry,item
+spaghetti,pasta,Food Cupboard / Pantry,item
+basmati rice,rice,Food Cupboard / Pantry,item
+brown rice,rice,Food Cupboard / Pantry,item
+jasmine rice,rice,Food Cupboard / Pantry,item
+rice,rice,Food Cupboard / Pantry,item
+dumpling frozen,frozen dumpling,Frozen,item
+frozen dumpling,frozen dumpling,Frozen,item
+frozen gyoza,frozen dumpling,Frozen,item
+ice cream,ice cream,Frozen,item
+icecream,ice cream,Frozen,item
+apple,apple,Fruit & Vegetables,item
+granny smith,apple,Fruit & Vegetables,item
+green apple,apple,Fruit & Vegetables,item
+red apple,apple,Fruit & Vegetables,item
+banana,banana,Fruit & Vegetables,item
+iceberg lettuce,lettuce,Fruit & Vegetables,item
+lettuce,lettuce,Fruit & Vegetables,item
+romaine lettuce,lettuce,Fruit & Vegetables,item
+mandarin,orange,Fruit & Vegetables,item
+orange,orange,Fruit & Vegetables,item
+tangerine,orange,Fruit & Vegetables,item
+cherry tomato,tomato,Fruit & Vegetables,item
+tomato,tomato,Fruit & Vegetables,item
+tomatoe,tomato,Fruit & Vegetables,item
+all purpose cleaner,cleaning spray,Household,item
+cleaner spray,cleaning spray,Household,item
+cleaning spray,cleaning spray,Household,item
+surface cleaner,cleaning spray,Household,item
+dish soap,dish soap,Household,item
+dishwashing liquid,dish soap,Household,item
+washing up liquid,dish soap,Household,item
+laundry detergent,laundry detergent,Household,item
+laundry liquid,laundry detergent,Household,item
+washing detergent,laundry detergent,Household,item
+chicken,chicken,Meat & Fish,item
+chicken breast,chicken,Meat & Fish,item
+chicken thigh,chicken,Meat & Fish,item
+whole chicken,chicken,Meat & Fish,item
+salmon,salmon,Meat & Fish,item
+salmon fillet,salmon,Meat & Fish,item
+salmon steak,salmon,Meat & Fish,item
+chip,chip,Treats & Snacks,item
+crisp,chip,Treats & Snacks,item
+potato chip,chip,Treats & Snacks,item
+chocolate,chocolate,Treats & Snacks,item
+dark chocolate,chocolate,Treats & Snacks,item
+milk chocolate,chocolate,Treats & Snacks,item
+milk chocolate bar,chocolate,Treats & Snacks,item
